@@ -21,7 +21,7 @@ always @(posedge clk or posedge reset) begin
 end
 //read
 always @(posedge clk or posedge reset) begin
-    if(reset) begin readptr<=0; data<=0;
+    if(reset) begin readptr<=0; data<=0; end
     else begin
         if(doread) begin
             data<= mem[readptr[PTR-1:0]];
