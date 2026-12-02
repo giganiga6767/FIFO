@@ -7,6 +7,7 @@ always @(posedge clk or posedge reset) begin
     else begin
         q1<=in;
         q2<=q1;
+		  end
 end
 assign out = q2;
 endmodule

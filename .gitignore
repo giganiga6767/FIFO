@@ -12,4 +12,32 @@ work/
 transcript
 c5_pin_model_dump.txt
 greybox_tmp/
+# Additional Quartus files
+*.qws
+*.jdi
+*.pin
+*.sld
+*.done
+*.qdf
+*.ddb
+*.tdf
+*.edf
+*.vqm
+*.qar
+*.qarlog
+hc_output/
+pll/
+reconfig_mif/
 
+# Additional simulation & waveform formats
+*.ghw
+*.vvp
+*.lxt
+*.lxt2
+*.fst
+modelsim.ini
+
+# Editor & OS temp files
+*~
+*.swp
+.DS_Store
